@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thors Bilvård & Gårdjobb</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    background:linear-gradient(135deg,#0a7a0a,#111);
+    padding:80px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:1.3rem;
+}
+
+.knapp{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 35px;
+    background:#00aa00;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+.knapp:hover{
+    background:#00cc00;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+h2{
+    text-align:center;
+    color:#00ff00;
+    margin-bottom:40px;
+    font-size:2.5rem;
+}
+
+.kort-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    justify-content:center;
+}
+
+.kort{
+    background:#1a1a1a;
+    border:2px solid #00aa00;
+    border-radius:15px;
+    padding:30px;
+    width:320px;
+    text-align:center;
+}
+
+.kort h3{
+    color:#00ff00;
+    margin-bottom:15px;
+}
+
+.pris{
+    font-size:2rem;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.kontakt{
+    background:#1a1a1a;
+    border-radius:15px;
+    padding:40px;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:8px;
+    background:#222;
+    color:white;
+}
+
+textarea{
+    height:150px;
+}
+
+button{
+    background:#00aa00;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-size:1.1rem;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00cc00;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚗 Thors Bilvård & Gårdjobb 🌱</h1>
+    <p>Billig och noggrann hjälp med biltvätt och gräsklippning.</p>
+    <p>📞 Ring eller SMS:a: 072-899 39 78</p>
+    <a href="#kontakt" class="knapp">Kontakta mig</a>
+</header>
+
+<section>
+    <h2>Mina tjänster</h2>
+
+    <div class="kort-container">
+
+        <div class="kort">
+            <h3>Utvändig biltvätt</h3>
+            <p>Tvätt av bilens utsida så att den blir ren och fin.</p>
+            <div class="pris">200 kr</div>
+        </div>
+
+        <div class="kort">
+            <h3>Invändig städning</h3>
+            <p>Dammsugning och rengöring av bilens insida.</p>
+            <div class="pris">150 kr</div>
+        </div>
+
+        <div class="kort">
+            <h3>Gräsklippning</h3>
+            <p>Pris beroende på tomtens storlek.</p>
+            <div class="pris">Kontakta för pris</div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Varför välja mig?</h2>
+
+    <div class="kort-container">
+
+        <div class="kort">
+            <h3>💰 Bra priser</h3>
+            <p>Prisvärda tjänster för alla.</p>
+        </div>
+
+        <div class="kort">
+            <h3>✅ Noggrant arbete</h3>
+            <p>Jag gör jobbet ordentligt.</p>
+        </div>
+
+        <div class="kort">
+            <h3>🤝 Trevlig service</h3>
+            <p>Jag bemöter alla kunder på ett vänligt sätt.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="kontakt">
+    <h2>Kontakta mig</h2>
+
+    <div class="kontakt">
+        <h3>📞 Telefon & SMS</h3>
+        <p><strong>072-899 39 78</strong></p>
+        <br>
+
+        <form>
+            <input type="text" placeholder="Ditt namn">
+            <input type="email" placeholder="Din e-postadress">
+            <textarea placeholder="Skriv ditt meddelande här..."></textarea>
+            <button type="submit">Skicka meddelande</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Thors Bilvård & Gårdjobb</p>
+</footer>
+
+</body>
+</html>
